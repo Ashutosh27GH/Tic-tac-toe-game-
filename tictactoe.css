@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(45deg, #03045e, #0077b6, #00b4d8, #90e0ef, #caf0f8);
+    background-size: 400% 400%;
+    animation: bg 12s ease infinite;
+    text-align: center;
+}
+
+@keyframes bg {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 100%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+nav {
+  font-family: "Macondo", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.heading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 13vh;
+    color: #01111aab;
+    font-size: 8vmin;
+}
+
+p {
+    border: 0.2vh solid white;
+    border-radius: 3rem;
+    padding: 1vh;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60vh;
+}
+
+.game {
+    height: 60vmin;
+    width: 60vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5vmin;
+}
+
+.box {
+    height: 18vmin;
+    width: 18vmin;
+    border: none;
+    border-radius: 1rem;
+    font-size: 8vmin;
+    color: cadetblue;
+    text-align: center;
+    cursor: pointer;
+}
+
+.container2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5vh;
+    color: #01111aab;
+}
+
+.new {
+    height: 6vh;
+    width: 22vh;
+    border-radius: 1rem;
+    border: none;
+    color: #01111aab;
+    background-color: #4ec8f8;
+    font-size: 3vmin;
+    cursor: pointer;
+}
+
+
+.reset {
+    height: 6vh;
+    width: 22vh;
+    border-radius: 1rem;
+    border: none;
+    color: #01111aab;
+    font-size: 3vh;
+    background-color: #4ec8f8;
+    cursor: pointer;
+}
+
+.container3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10vh;
+    color: #01111aab;
+    font-size: 5vh;
+}
+
+.winner {
+    border: 0.2vh solid white;
+    border-radius: 3.2vh;
+    padding: 1vh;
+}
+ 
+.hide {
+    display: none;
+}
+
+.gameInfo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gameInfo p {
+    font-size: 2vh;
+    width: fit-content;
+}
+
